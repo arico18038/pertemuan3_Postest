@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF6FF"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".ResultActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HASIL INPUT DATA"
+        android:textColor="#6A1B9A"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/tampilNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nama: "
+        android:textSize="18sp"
+        android:textColor="#4A148C"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tampilUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Username: "
+        android:textSize="18sp"
+        android:textColor="#4A148C"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tampilUmur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Umur: "
+        android:textSize="18sp"
+        android:textColor="#4A148C"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tampilEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email: "
+        android:textSize="18sp"
+        android:textColor="#4A148C"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tampilKelamin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jenis Kelamin: "
+        android:textSize="18sp"
+        android:textColor="#4A148C"
+        android:layout_marginBottom="8dp" />
+
+</LinearLayout>
